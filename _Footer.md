@@ -1,0 +1,1 @@
+[CommandTrayHost Wiki](https://github.com/rexdf/CommandTrayHost/wiki) Content on this site is licensed under a [Creative Commons Attribution 4.0 International license](http://creativecommons.org/licenses/by/4.0/) 
