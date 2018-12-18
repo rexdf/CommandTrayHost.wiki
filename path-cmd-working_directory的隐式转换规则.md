@@ -24,8 +24,10 @@
 "F:\\" "a.exe" "."  --> "F:\\" "F:\\a.exe" "D:\\CTH"
 
 "F:\\" "a.exe" "a"  --> "F:\\" "F:\\a.exe" "F:\\a"
-"F:\\" "a.exe" ".\\a"  --> "F:\\" "F:\\a.exe" "D:\\CTH\\a"
-"F:\\" "a.exe" "..\\a"  --> "F:\\" "F:\\a.exe" "D:\\a"
+"F:\\" "a.exe" ".\\a"  --> "F:\\" "F:\\a.exe" "F:\\a"
+"F:\\" "a.exe" "..\\a"  --> "F:\\" "F:\\a.exe" "F:\\a"
+"F:\\" "a.exe" ":a"  --> "F:\\" "F:\\a.exe" "D:\\CTH\\a"
+"F:\\" "a.exe" ":..\\a"  --> "F:\\" "F:\\a.exe" "D:\\a"
 
 "F:\\" "C:\\a.exe" "a"  --> "F:\\" "C:\\a.exe" "F:\\a"
 "F:\\" "C:\\a.exe" ":.\\a"  --> "F:\\" "C:\\a.exe" "D:\\CTH\\a"
