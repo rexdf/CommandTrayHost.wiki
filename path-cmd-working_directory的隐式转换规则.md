@@ -14,14 +14,14 @@
 
 ```
 "" "C:\\a.exe" ""  --> "C:\\" "C:\\a.exe" "C:\\"
-"" "C:\\a.exe" "." --> "C:\\" "C:\\a.exe" "D:\\CTH\\"
+"" "C:\\a.exe" ":" --> "C:\\" "C:\\a.exe" "D:\\CTH\\"
 
 "" "C:\\a.exe" "E:\\data"  --> "C:\\" "C:\\a.exe" "E:\\data"
 
 "" "a.exe" ""  --> "D:\\CTH" "D:\\CTH\\a.exe" "D:\\CTH"
 
 "F:\\" "a.exe" ""  --> "F:\\" "F:\\a.exe" "F:\\"
-"F:\\" "a.exe" "."  --> "F:\\" "F:\\a.exe" "D:\\CTH"
+"F:\\" "a.exe" ":"  --> "F:\\" "F:\\a.exe" "D:\\CTH"
 
 "F:\\" "a.exe" "a"  --> "F:\\" "F:\\a.exe" "F:\\a"
 "F:\\" "a.exe" ".\\a"  --> "F:\\" "F:\\a.exe" "F:\\a"
