@@ -28,6 +28,10 @@ restart 触发时先关闭，在重新运行。
 
 stop 触发时执行关闭
 
+start_count_stop 基本和start相同，只是count的最后一次改成执行stop
+
+restart_count_stop 基本和restart相同，只是count的最后一次改成执行stop
+
 # 其他说明
 count，用于触发多少次就不触发了。
 
